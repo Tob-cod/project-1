@@ -1,0 +1,156 @@
+body{
+  font-family: roboto, arial;
+  margin: 0;
+  height: 100%;
+}
+
+.grresy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 689px;
+  background-image: url('/imgfld/bgt.jpg');
+  background-size: cover;
+  z-index: 0;
+  font-family: roboto, arial;
+  color: white;
+}
+
+.brdrdiv{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  border: none;
+  margin-top: 99px;
+  width: 400px;
+  height: 250px;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+.jder,
+.wltbcl{
+  font-size: 30px;
+  font-weight: bold;
+
+}
+
+.restu{
+  font-size: medium;
+}
+
+.gtnithbtn{
+  margin-top: 25px;
+  background-color: rgb(255, 115, 0);
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 7px;
+  font-family: roboto, arial;
+  font-weight: 500;
+}
+.gtnithbtn:hover{
+  background-color: orange;
+}
+
+.txtdpre{
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  height: 270px;
+  z-index: 0;
+  font-family: roboto, arial;
+  color: black;
+  background-color: white;
+}
+
+.fresr{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  border: none;
+  margin-top: 8px;
+}
+
+.jder{
+  color: rgb(0, 83, 146);
+  margin-bottom: 19px;
+  margin-top: 0;
+}
+
+.grest{
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.drese{
+  margin-top: 6px;
+}
+
+.scndtxt{
+  height: 180px;
+  background-color: lightgray;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 0;
+  font-family: roboto, arial;
+  color: black;
+}
+
+.abtcls{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  color: rgb(88, 147, 0);
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.abtclos{
+  display: flex;
+  justify-content: center;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.fllw{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rest-text{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: medium;
+}
+
+.cutxt{
+  color: rgb(214, 26, 26);
+  margin-bottom: 15px;
+  margin-top: 30px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.telno{
+  margin-bottom: 19px;
+}
+
+.btmsec{
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  bottom: 0;
+  font-size: medium;
+  left: 0;
+  right: 0;
+  height: 80px;
+  color: white;
+  background-color: rgb(32, 102, 125)
+}
